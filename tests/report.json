@@ -1,0 +1,397 @@
+{
+  "tool": "loan-repayment-calc",
+  "date": "2026-12-23",
+  "passed": 64,
+  "total": 64,
+  "failed": [],
+  "results": [
+    {
+      "id": "static.files",
+      "name": "핵심 파일 존재 (index/styles/app/config/robots/sitemap)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.title",
+      "name": "title에 주제·브랜드 포함",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.description",
+      "name": "meta description 포함",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.keywords",
+      "name": "meta keywords 포함",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.canonical",
+      "name": "canonical = 배포 URL",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.og",
+      "name": "OG title/description/url/image/type/locale ko_KR",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.twitter",
+      "name": "twitter summary_large_image + image",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.verify_meta",
+      "name": "google-site-verification meta tag",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.robots_meta",
+      "name": "meta robots index,follow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.robots_txt",
+      "name": "robots.txt Allow + Sitemap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.sitemap",
+      "name": "sitemap.xml loc + lastmod 2026-12-23",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "jsonld.faq_count",
+      "name": "JSON-LD FAQPage 10문항",
+      "ok": true,
+      "detail": "10"
+    },
+    {
+      "id": "jsonld.webapp",
+      "name": "JSON-LD WebApplication",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "jsonld.faq_match",
+      "name": "JSON-LD FAQ 10문항이 화면 summary/답변과 완전 일치",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "html.no_coupang_enabled",
+      "name": "기본 config: 쿠팡 슬롯 비활성·빈 URL",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "ui.title",
+      "name": "h1 표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "ui.default_monthly",
+      "name": "기본값(3억·4%·30년 원리금균등) 월 납부액 1,432,246원",
+      "ok": true,
+      "detail": "1,432,246원"
+    },
+    {
+      "id": "ui.default_interest",
+      "name": "기본값 총이자 215,608,519원",
+      "ok": true,
+      "detail": "215,608,519원"
+    },
+    {
+      "id": "ui.default_totalpay",
+      "name": "기본값 총상환액 515,608,519원",
+      "ok": true,
+      "detail": "515,608,519원"
+    },
+    {
+      "id": "ui.default_verdict",
+      "name": "결과 해석 문구 표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "ui.compare_rows",
+      "name": "3종 비교표 3행",
+      "ok": true,
+      "detail": "['원리금균등 선택 1,432,246원 1,432,246원 215,608,519원 515,608,519원 기준', '원금균등 1,833,333원 1,833,333원 180,500,000원 480,500,000원 −35,108,519원', '만기일시 1,000,000원 1,000,000원 360,000,000원 660,000,000원 +144,391,481원']"
+    },
+    {
+      "id": "ui.compare_values",
+      "name": "비교표에 원금균등 180,500,000원 · 만기일시 360,000,000원",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "ui.schedule_rows",
+      "name": "상환 스케줄 주요 회차 표시(7행 내외)",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "id": "ui.method_equalPrincipal",
+      "name": "원금균등 전환 시 첫 달 1,833,333원",
+      "ok": true,
+      "detail": "1,833,333원"
+    },
+    {
+      "id": "ui.method_equalPrincipal_interest",
+      "name": "원금균등 총이자 180,500,000원",
+      "ok": true,
+      "detail": "180,500,000원"
+    },
+    {
+      "id": "ui.method_balloon",
+      "name": "만기일시 전환 시 매월 이자 1,000,000원 · 총이자 360,000,000원",
+      "ok": true,
+      "detail": "1,000,000원 / 360,000,000원"
+    },
+    {
+      "id": "ui.grace_interest",
+      "name": "12개월 거치 총이자 219,356,298원",
+      "ok": true,
+      "detail": "219,356,298원"
+    },
+    {
+      "id": "ui.grace_main_label",
+      "name": "거치 후 월 납부액 라벨",
+      "ok": true,
+      "detail": "거치 후 월 납부액"
+    },
+    {
+      "id": "ui.extra_saved",
+      "name": "중도상환 절감 이자 6,911,877원",
+      "ok": true,
+      "detail": "6,911,877원"
+    },
+    {
+      "id": "ui.extra_fee",
+      "name": "중도상환수수료 36,667원",
+      "ok": true,
+      "detail": "36,667원"
+    },
+    {
+      "id": "ui.extra_net",
+      "name": "순절감액 6,875,210원",
+      "ok": true,
+      "detail": "6,875,210원"
+    },
+    {
+      "id": "ui.extra_new_interest",
+      "name": "중도상환 후 총이자 208,696,643원",
+      "ok": true,
+      "detail": "208,696,643원"
+    },
+    {
+      "id": "model.js_vs_python",
+      "name": "JS 계산 = Python 독립모델 (6개 케이스)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.default_kit_on",
+      "name": "기본: AI 진단기 배너 활성",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.default_kit_url",
+      "name": "AI 진단기 링크/rel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.default_mid_off",
+      "name": "기본: 쿠팡 중간 슬롯 비활성(hidden)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.default_bottom_off",
+      "name": "기본: 쿠팡 하단 슬롯 비활성(hidden)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "desktop.console",
+      "name": "데스크톱 콘솔 에러 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "desktop.pageerror",
+      "name": "데스크톱 페이지 예외 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "desktop.external_requests",
+      "name": "데스크톱 외부 네트워크 요청 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "desktop.failed_requests",
+      "name": "데스크톱 리소스 실패 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "mobile.overflow.initial",
+      "name": "모바일 390 가로 스크롤 없음 (initial)",
+      "ok": true,
+      "detail": "{'docScrollWidth': 390, 'innerWidth': 390, 'offenders': []}"
+    },
+    {
+      "id": "mobile.overflow.faq_open",
+      "name": "모바일 390 가로 스크롤 없음 (faq_open)",
+      "ok": true,
+      "detail": "{'docScrollWidth': 390, 'innerWidth': 390, 'offenders': []}"
+    },
+    {
+      "id": "mobile.overflow.result_long",
+      "name": "모바일 390 가로 스크롤 없음 (result_long)",
+      "ok": true,
+      "detail": "{'docScrollWidth': 390, 'innerWidth': 390, 'offenders': []}"
+    },
+    {
+      "id": "mobile.result_visible",
+      "name": "모바일 결과 카드 표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "mobile.touch_targets",
+      "name": "버튼 터치 높이 40px 이상(주요 44px)",
+      "ok": true,
+      "detail": "38"
+    },
+    {
+      "id": "mobile.console",
+      "name": "모바일 콘솔 에러 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "mobile.pageerror",
+      "name": "모바일 페이지 예외 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "slots.mock_mid_active",
+      "name": "모의 활성: 중간 팁 카드 노출",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.mock_mid_link",
+      "name": "중간 팁 카드 링크·rel·대가성 문구",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.mock_mid_caption_size",
+      "name": "대가성 문구 11px 회색 캡션",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.mock_bottom_active",
+      "name": "모의 활성: 하단 쿠팡 배너 노출",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.mock_bottom_link",
+      "name": "하단 배너 링크·rel·대가성 문구",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.mock_kit_active",
+      "name": "모의 활성: AI 진단기 배너 노출",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.order_mid_below_input",
+      "name": "중간 카드가 입력 카드 아래",
+      "ok": true,
+      "detail": "[{'id': 'input-card', 'top': 527, 'bottom': 1558, 'left': 60}, {'id': 'coupang-mid-slot', 'top': 1574, 'bottom': 1752, 'left': 60}, {'id': 'result-card', 'top': 527, 'bottom': 1198, 'left': 661}, {'id': 'paid-kit-slot', 'top': 4655, 'bottom': 4811, 'left': 60}, {'id': 'coupang-banner-slot', 'top': 4811, 'bottom': 4966, 'left': 60}]"
+    },
+    {
+      "id": "slots.order_stack_bottom",
+      "name": "진단기 → 하단 배너 순서(겹침 없음)",
+      "ok": true,
+      "detail": "[{'id': 'input-card', 'top': 527, 'bottom': 1558, 'left': 60}, {'id': 'coupang-mid-slot', 'top': 1574, 'bottom': 1752, 'left': 60}, {'id': 'result-card', 'top': 527, 'bottom': 1198, 'left': 661}, {'id': 'paid-kit-slot', 'top': 4655, 'bottom': 4811, 'left': 60}, {'id': 'coupang-banner-slot', 'top': 4811, 'bottom': 4966, 'left': 60}]"
+    },
+    {
+      "id": "slots.console",
+      "name": "슬롯 활성 콘솔 에러 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "preview.og",
+      "name": "OG 이미지 previews/og.png (1200×630)",
+      "ok": true,
+      "detail": "(1200, 630) 127547b"
+    },
+    {
+      "id": "preview.landing_png",
+      "name": "스크린샷 previews/landing.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "preview.result_png",
+      "name": "스크린샷 previews/result.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "preview.mobile_landing_png",
+      "name": "스크린샷 previews/mobile_landing.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "preview.mobile_result_png",
+      "name": "스크린샷 previews/mobile_result.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "preview.slots_stacked_png",
+      "name": "스크린샷 previews/slots_stacked.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "preview.coupang_mid_card_png",
+      "name": "스크린샷 previews/coupang_mid_card.png",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "metrics": {
+    "passed": 64,
+    "total": 64
+  }
+}
