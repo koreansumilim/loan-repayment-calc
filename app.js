@@ -406,6 +406,47 @@
 
   /* 배너 슬롯 렌더 */
   function renderSlots() {
+    /* 함께 보면 좋은 실전 가이드 — 2팀 전자책 (결과 영역 아래 · 자사 전자책 안내 카드) */
+    var eg = CFG.ebookGuide || {};
+    var egSlot = document.getElementById('ebook-guide-slot');
+    if (egSlot) {
+      var egUrl = String(eg.url || '');
+      if (eg.enabled && /^https?:\/\//.test(egUrl)) {
+        egSlot.hidden = false;
+        egSlot.setAttribute('data-slot-state', 'active');
+        var egPoints = Array.isArray(eg.points) && eg.points.length
+          ? '<ul class="book-guide-points" aria-label="핵심 구성">' + eg.points.map(function (pt) { return '<li>' + esc(pt) + '</li>'; }).join('') + '</ul>'
+          : '';
+        egSlot.innerHTML =
+          '<article class="book-guide" id="ebook-guide-card" aria-labelledby="ebook-guide-title">' +
+            '<div class="book-guide-cover" aria-hidden="true">' +
+              (eg.coverKicker ? '<span class="book-guide-cover-kicker">' + esc(eg.coverKicker) + '</span>' : '') +
+              '<strong class="book-guide-cover-title">' + esc(eg.coverTitle || eg.title || '') + '</strong>' +
+              (eg.coverAuthor ? '<span class="book-guide-cover-author">' + esc(eg.coverAuthor) + '</span>' : '') +
+            '</div>' +
+            '<div class="book-guide-body">' +
+              '<span class="book-guide-kicker">' + esc(eg.kicker || '함께 보면 좋은 실전 가이드') + '</span>' +
+              '<h2 class="book-guide-title" id="ebook-guide-title">' + esc(eg.title || '') + '</h2>' +
+              '<p class="book-guide-desc">' + esc(eg.description || '') + '</p>' +
+              egPoints +
+              '<div class="book-guide-foot">' +
+                '<p class="book-guide-meta">' +
+                  (eg.price ? '<strong class="book-guide-price">' + esc(eg.price) + '</strong>' : '') +
+                  (eg.priceNote ? '<span class="book-guide-note">' + esc(eg.priceNote) + '</span>' : '') +
+                '</p>' +
+                '<a class="btn btn-primary" id="ebook-guide-cta" href="' + esc(egUrl) + '" target="_blank" rel="' + esc(eg.rel || 'noopener') + '">' +
+                  esc(eg.ctaLabel || '살펴보기') +
+                '</a>' +
+              '</div>' +
+            '</div>' +
+          '</article>';
+      } else {
+        egSlot.hidden = true;
+        egSlot.setAttribute('data-slot-state', 'off');
+        egSlot.innerHTML = '';
+      }
+    }
+
     var kit = CFG.paidKit || {};
     var kitSlot = document.getElementById('paid-kit-slot');
     if (kitSlot) {
